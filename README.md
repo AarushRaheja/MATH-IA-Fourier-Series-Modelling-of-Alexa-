@@ -24,7 +24,7 @@ Originally written up as a research investigation on the maths behind Alexa-styl
 git clone https://github.com/AarushRaheja/fourier-voice-reconstruction
 cd fourier-voice-reconstruction
 pip install numpy scipy matplotlib
-jupyter lab "Math IA.ipynb"
+jupyter lab fourier_voice_analysis.ipynb
 ```
 
 ## Next
